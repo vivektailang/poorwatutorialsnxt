@@ -45,6 +45,41 @@
                     </article>
                 </div>
 
+                <h2 class="earlier-schedule-heading">Earlier Practice Tests</h2>
+                <div class="schedule-grid schedule-grid-previous">
+                    <article class="schedule-card">
+                        <div class="schedule-date">
+                            <i class="fas fa-calendar-day"></i>
+                            <div>
+                                <span class="schedule-day">Tuesday</span>
+                                <strong>24 November 2026</strong>
+                            </div>
+                        </div>
+                        <h3>Practice Test</h3>
+                        <p class="test-description">Practice test covering:</p>
+                        <div class="chapter-list">
+                            <div class="chapter"><span>1</span> Linear Equations</div>
+                            <div class="chapter"><span>2</span> Quadratic Equations</div>
+                        </div>
+                    </article>
+
+                    <article class="schedule-card">
+                        <div class="schedule-date">
+                            <i class="fas fa-calendar-day"></i>
+                            <div>
+                                <span class="schedule-day">Thursday</span>
+                                <strong>26 November 2026</strong>
+                            </div>
+                        </div>
+                        <h3>Practice Test</h3>
+                        <p class="test-description">Practice test covering:</p>
+                        <div class="chapter-list">
+                            <div class="chapter"><span>1</span> Real Numbers</div>
+                            <div class="chapter"><span>2</span> Polynomials</div>
+                        </div>
+                    </article>
+                </div>
+
                 <p class="schedule-reminder"><i class="fas fa-pencil"></i> Bring your notebook and come prepared.</p>
             </div>
         </section>
@@ -69,6 +104,15 @@
             max-width: 700px;
             margin: 0 auto;
         }
+        .earlier-schedule-heading {
+            max-width: 950px;
+            margin: 42px auto 16px;
+            font-size: 1.55rem;
+        }
+        .schedule-grid-previous {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            max-width: 950px;
+        }
         .schedule-card {
             background: #fff;
             border-radius: 18px;
@@ -90,6 +134,7 @@
         .schedule-day { font-weight: 800; font-size: 1.15rem; }
         .schedule-date strong { font-size: 1rem; }
         .schedule-card h2 { margin: 22px 0 8px; font-size: 1.75rem; }
+        .schedule-card h3 { margin: 22px 0 8px; font-size: 1.35rem; }
         .test-description { margin: 0 0 14px; color: #5f6f7f; }
         .schedule-time {
             display: flex;
@@ -147,6 +192,8 @@
                 grid-template-columns: minmax(0, 1fr);
                 gap: 8px;
             }
+            .earlier-schedule-heading { margin: 18px auto 8px; font-size: 1rem; }
+            .schedule-grid-previous { grid-template-columns: minmax(0, 1fr); }
             .schedule-card {
                 border-radius: 10px;
                 padding: 9px 7px;
@@ -161,6 +208,7 @@
             .schedule-day { font-size: 0.78rem; }
             .schedule-date strong { font-size: 0.66rem; }
             .schedule-card h2 { font-size: 0.86rem; margin: 8px 0 2px; }
+            .schedule-card h3 { font-size: 0.82rem; margin: 8px 0 2px; }
             .test-description { font-size: 0.68rem; line-height: 1.15; margin-bottom: 5px; }
             .schedule-time {
                 gap: 6px;

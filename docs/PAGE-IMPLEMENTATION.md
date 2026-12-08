@@ -195,13 +195,14 @@ All result thumbnails use `img/results_yearwise/`. These are the current referen
 
 **Structure and content**
 
-- A standalone Class 10 student notice page with one scheduled event: the 1st Full Portion Test, 2nd round, on Wednesday, 9 December 2026, from 3:55 PM to 6:25 PM.
+- A standalone Class 10 student notice page with the upcoming 1st Full Portion Test, 2nd round, on Wednesday, 9 December 2026, from 3:55 PM to 6:25 PM.
+- The earlier Tuesday, 24 November 2026 test on Linear Equations and Quadratic Equations, and Thursday, 26 November 2026 test on Real Numbers and Polynomials, are retained below the upcoming event under “Earlier Practice Tests.”
 - The event is for students who did not attempt the earlier round. A reminder below the schedule asks students to bring their notebook and come prepared.
 - The page is directly shareable and is not included in the public navigation menu.
 
 **Layout and validation**
 
-- Page-specific styles are inline. The single test card uses a one-column layout on desktop and mobile, with the time displayed separately from the date.
+- Page-specific styles are inline. The upcoming test uses a one-column layout; earlier tests display in two columns on desktop and stack on mobile. The upcoming test time is displayed separately from its date.
 - When changing the schedule, keep the page description and Open Graph description aligned with the visible event details. Preview at desktop and mobile widths.
 
 ### Contact — [`contact.html`](../contact.html)
