@@ -3,9 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Class 10 Practice Test Schedule | Poorwa Tutorials</title>
+    <title>Class 10 Full Portion Test Schedule | Poorwa Tutorials</title>
     <meta name="description" content="Class 10 1st Full Portion Test, 2nd round: Wednesday, 9 December 2026, 3:55 to 6:25 PM at Poorwa Tutorials.">
-    <meta property="og:title" content="Class 10 Practice Test Schedule">
+    <meta property="og:title" content="Class 10 Full Portion Test Schedule">
     <meta property="og:description" content="Wednesday, 9 December 2026, 3:55 to 6:25 PM: 1st Full Portion Test, 2nd round, for students who did not attempt earlier.">
     <meta property="og:url" content="https://poorwatutorials.in/test-schedule.html">
     <meta property="og:type" content="website">
@@ -21,7 +21,6 @@
         <section class="schedule-hero">
             <div class="container">
                 <p class="schedule-kicker"><i class="fas fa-calendar-check"></i> Student Notice</p>
-                <h1>Class 10 Full Portion Test Schedule</h1>
             </div>
         </section>
 
@@ -45,41 +44,6 @@
                     </article>
                 </div>
 
-                <h2 class="earlier-schedule-heading">Earlier Practice Tests</h2>
-                <div class="schedule-grid schedule-grid-previous">
-                    <article class="schedule-card">
-                        <div class="schedule-date">
-                            <i class="fas fa-calendar-day"></i>
-                            <div>
-                                <span class="schedule-day">Tuesday</span>
-                                <strong>24 November 2026</strong>
-                            </div>
-                        </div>
-                        <h3>Practice Test</h3>
-                        <p class="test-description">Practice test covering:</p>
-                        <div class="chapter-list">
-                            <div class="chapter"><span>1</span> Linear Equations</div>
-                            <div class="chapter"><span>2</span> Quadratic Equations</div>
-                        </div>
-                    </article>
-
-                    <article class="schedule-card">
-                        <div class="schedule-date">
-                            <i class="fas fa-calendar-day"></i>
-                            <div>
-                                <span class="schedule-day">Thursday</span>
-                                <strong>26 November 2026</strong>
-                            </div>
-                        </div>
-                        <h3>Practice Test</h3>
-                        <p class="test-description">Practice test covering:</p>
-                        <div class="chapter-list">
-                            <div class="chapter"><span>1</span> Real Numbers</div>
-                            <div class="chapter"><span>2</span> Polynomials</div>
-                        </div>
-                    </article>
-                </div>
-
                 <p class="schedule-reminder"><i class="fas fa-pencil"></i> Bring your notebook and come prepared.</p>
             </div>
         </section>
@@ -92,26 +56,24 @@
         .schedule-hero {
             background: linear-gradient(135deg, #203a61 0%, #4A90E2 100%);
             color: #fff;
-            padding: 55px 20px;
+            padding: 2px;
         }
-        .schedule-hero h1 { color: #fff; font-size: 2.8rem; margin: 8px 0 0; }
-        .schedule-kicker { color: #f6cf65; font-size: 1.05rem; font-weight: 700; letter-spacing: 1px; }
-        .schedule-content { padding: 55px 0 70px; }
+        .schedule-hero .container {
+            display: flex;
+            justify-content: center;
+            width: 100%;
+            max-width: none;
+        }
+        .schedule-hero h1 { color: #fff; font-family: inherit; font-size: 2.8rem; font-weight: 700; margin: 8px 0 0; }
+        .schedule-kicker { color: #f6cf65; font-size: 1.05rem; font-weight: 700; letter-spacing: 1px; margin: 0; text-align: center; }
+        .schedule-hero .schedule-kicker { width: 100%; text-align: center; }
+        .schedule-content { padding: 10px 0 10px; }
         .schedule-grid {
             display: grid;
             grid-template-columns: minmax(0, 1fr);
             gap: 28px;
             max-width: 700px;
             margin: 0 auto;
-        }
-        .earlier-schedule-heading {
-            max-width: 950px;
-            margin: 42px auto 16px;
-            font-size: 1.55rem;
-        }
-        .schedule-grid-previous {
-            grid-template-columns: repeat(2, minmax(0, 1fr));
-            max-width: 950px;
         }
         .schedule-card {
             background: #fff;
@@ -123,6 +85,7 @@
         .schedule-date {
             display: flex;
             align-items: center;
+            justify-content: center;
             gap: 12px;
             background: #edf5ff;
             color: #205080;
@@ -130,48 +93,29 @@
             padding: 12px 16px;
         }
         .schedule-date i { font-size: 1.4rem; }
-        .schedule-date div { display: flex; flex-direction: column; line-height: 1.35; }
-        .schedule-day { font-weight: 800; font-size: 1.15rem; }
-        .schedule-date strong { font-size: 1rem; }
+        .schedule-date div { display: flex; flex-direction: column; align-items: center; line-height: 1.35; text-align: center; }
+        .schedule-day,
+        .schedule-date strong,
+        .schedule-time strong {
+            font-family: inherit;
+            font-size: 24px;
+            font-weight: 700;
+        }
         .schedule-card h2 { margin: 22px 0 8px; font-size: 1.75rem; }
-        .schedule-card h3 { margin: 22px 0 8px; font-size: 1.35rem; }
         .test-description { margin: 0 0 14px; color: #5f6f7f; }
         .schedule-time {
             display: flex;
             align-items: center;
+            justify-content: center;
             gap: 10px;
             background: #edf5ff;
             color: #205080;
             border-radius: 10px;
             padding: 14px;
             font-size: 1.1rem;
+            text-align: center;
         }
         .schedule-time i { font-size: 1.2rem; }
-        .chapter-list { display: grid; gap: 12px; }
-        .chapter {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            background: #f8fbff;
-            border: 1px solid #e3edf8;
-            border-radius: 10px;
-            padding: 13px;
-            font-size: 1.08rem;
-            font-weight: 700;
-            color: #2c3e50;
-            text-align: left;
-        }
-        .chapter span {
-            width: 34px;
-            height: 34px;
-            flex: 0 0 34px;
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            border-radius: 50%;
-            background: #4A90E2;
-            color: #fff;
-        }
         .schedule-reminder {
             max-width: 950px;
             margin: 28px auto 0;
@@ -183,8 +127,8 @@
         }
 
         @media (max-width: 700px) {
-            .schedule-hero { padding: 18px 12px 14px; }
-            .schedule-kicker { font-size: 0.75rem; margin-bottom: 2px; }
+            .schedule-hero { padding: 2px; }
+            .schedule-kicker { font-size: 0.75rem; }
             .schedule-hero h1 { font-size: 1.45rem; line-height: 1.2; margin: 3px 0 0; }
             .schedule-content { padding: 12px 0 18px; }
             .schedule-content .container { width: calc(100% - 20px); }
@@ -192,8 +136,6 @@
                 grid-template-columns: minmax(0, 1fr);
                 gap: 8px;
             }
-            .earlier-schedule-heading { margin: 18px auto 8px; font-size: 1rem; }
-            .schedule-grid-previous { grid-template-columns: minmax(0, 1fr); }
             .schedule-card {
                 border-radius: 10px;
                 padding: 9px 7px;
@@ -205,10 +147,7 @@
                 padding: 7px 6px;
             }
             .schedule-date i { font-size: 0.82rem; }
-            .schedule-day { font-size: 0.78rem; }
-            .schedule-date strong { font-size: 0.66rem; }
             .schedule-card h2 { font-size: 0.86rem; margin: 8px 0 2px; }
-            .schedule-card h3 { font-size: 0.82rem; margin: 8px 0 2px; }
             .test-description { font-size: 0.68rem; line-height: 1.15; margin-bottom: 5px; }
             .schedule-time {
                 gap: 6px;
@@ -217,20 +156,6 @@
                 font-size: 0.72rem;
             }
             .schedule-time i { font-size: 0.82rem; }
-            .chapter-list { gap: 5px; }
-            .chapter {
-                gap: 5px;
-                border-radius: 6px;
-                padding: 5px 4px;
-                font-size: 0.68rem;
-                line-height: 1.15;
-            }
-            .chapter span {
-                width: 20px;
-                height: 20px;
-                flex-basis: 20px;
-                font-size: 0.68rem;
-            }
             .schedule-reminder {
                 margin-top: 8px;
                 border-radius: 7px;
@@ -263,7 +188,7 @@
         }
 
         @media (max-width: 700px) and (orientation: portrait) {
-            .schedule-hero { padding-top: 10px; padding-bottom: 8px; }
+            .schedule-hero { padding-top: 2px; padding-bottom: 2px; }
             .schedule-content { padding-top: 8px; padding-bottom: 10px; }
         }
     </style>
