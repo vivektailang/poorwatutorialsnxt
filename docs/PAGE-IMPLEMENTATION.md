@@ -191,6 +191,19 @@ All result thumbnails use `img/results_yearwise/`. These are the current referen
 - The currently referenced section IDs are `gallery`, `results`, and `advertisement`. Home's `gallery.html#farewell` link currently has no matching `id="farewell"` here.
 - Preserve each image's useful `alt` text, adjacent visible caption, and `loading="lazy"` on long galleries. Some ticket strip images are intentionally repeated in the event gallery.
 
+### Test Schedule — [`test-schedule.html`](../test-schedule.html)
+
+**Structure and content**
+
+- A standalone Class 10 student notice page with one scheduled event: the 1st Full Portion Test, 2nd round, on Wednesday, 9 December 2026, from 3:55 PM to 6:25 PM.
+- The event is for students who did not attempt the earlier round. A reminder below the schedule asks students to bring their notebook and come prepared.
+- The page is directly shareable and is not included in the public navigation menu.
+
+**Layout and validation**
+
+- Page-specific styles are inline. The single test card uses a one-column layout on desktop and mobile, with the time displayed separately from the date.
+- When changing the schedule, keep the page description and Open Graph description aligned with the visible event details. Preview at desktop and mobile widths.
+
 ### Contact — [`contact.html`](../contact.html)
 
 **Structure and text**
